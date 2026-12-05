@@ -2,11 +2,23 @@
 
 Projet de recherche reproductible réalisé dans le cadre du TP1. Le notebook explore un jeu de données de plantes : structure et qualité des données, statistiques descriptives, répartition des espèces et des sites, et relations visuelles entre mesures environnementales et végétales.
 
-## Contenu du projet
+## Structure du projet
+
+```text
+Plant_Biodiversity_Project/
+├── data/          # Fichiers de données source
+├── notebooks/     # Notebook d'analyse Jupyter
+├── figures/       # Graphiques exportés par le notebook
+├── results/       # Tableaux descriptifs exportés
+├── README.md
+└── requirements.txt
+```
 
 - `data/plants_tp1-0-1.csv` : données utilisées par le notebook.
 - `data/plants_tp1-0-1.xlsx` : fichier Excel fourni avec le TP.
 - `notebooks/01_analyse_exploratoire.ipynb` : analyse et visualisations.
+- `figures/` : graphiques PNG enregistrés lors de l'exécution.
+- `results/` : tableaux CSV enregistrés lors de l'exécution.
 - `requirements.txt` : bibliothèques Python nécessaires.
 
 ## Reproduire l'analyse
@@ -22,7 +34,7 @@ Projet de recherche reproductible réalisé dans le cadre du TP1. Le notebook ex
 
 5. Ouvrir `notebooks/01_analyse_exploratoire.ipynb`, choisir le noyau Python installé, puis utiliser **Run All**.
 
-Le notebook cherche le CSV dans `data/` depuis la racine du projet ou dans `../data/` depuis le dossier `notebooks/`.
+Le notebook cherche le CSV dans `data/` depuis la racine du projet ou dans `../data/` depuis le dossier `notebooks/`. Il crée `figures/` et `results/` si nécessaire, puis y enregistre les graphiques et les tableaux descriptifs.
 
 ## Résultats principaux
 
