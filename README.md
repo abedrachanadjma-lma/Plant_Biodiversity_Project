@@ -17,8 +17,8 @@ Plant_Biodiversity_Project/
 - `data/plants_tp1-0-1.csv` : données utilisées par le notebook.
 - `data/plants_tp1-0-1.xlsx` : fichier Excel fourni avec le TP.
 - `notebooks/01_analyse_exploratoire.ipynb` : analyse et visualisations.
-- `figures/` : graphiques PNG enregistrés lors de l'exécution.
-- `results/` : tableaux CSV enregistrés lors de l'exécution.
+- `figures/` : graphiques PNG enregistrés lors de l'exécution, dont la répartition des observations, les moyennes de biomasse et les relations entre mesures.
+- `results/` : tableaux CSV enregistrés lors de l'exécution : statistiques descriptives, effectifs par espèce et site, et biomasse moyenne par espèce et par site.
 - `requirements.txt` : bibliothèques Python nécessaires.
 
 ## Reproduire l'analyse
@@ -38,7 +38,7 @@ Le notebook cherche le CSV dans `data/` depuis la racine du projet ou dans `../d
 
 ## Résultats principaux
 
-Le jeu de données contient 240 observations et 7 variables. Les cinq espèces sont représentées par 48 observations chacune, et les quatre sites par 60 observations chacun. Le contrôle trouve 17 valeurs manquantes au total (Rainfall : 5, Height : 4, Leaf_area : 5, Biomass : 3) et aucune ligne dupliquée. Les graphiques sont descriptifs et ne permettent pas de conclure à une causalité.
+Le fichier source contient 240 observations et 7 variables. Le contrôle trouve 17 valeurs manquantes (Rainfall : 5, Height : 4, Leaf_area : 5, Biomass : 3) et aucune ligne dupliquée. L'analyse conserve 237 lignes après exclusion des trois lignes sans Biomass; les autres valeurs manquantes restent prises en compte variable par variable. Les valeurs atypiques sont repérées par la règle IQR sans être supprimées automatiquement. Les graphiques et les moyennes décrivent l'échantillon; ils ne permettent pas de conclure à une causalité.
 
 ## Limites
 
